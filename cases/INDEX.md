@@ -128,6 +128,8 @@ Cases are grouped by category. Within each category, newest first.
 
 ## Democracy, politics and information
 
+- [2026-12-11 — Reducing Prejudice and Discrimination Against People of African Descent: What the Evidence Supports and How Programmes Combine](democracy_politics_and_information/reducing-prejudice-against-people-of-african-descent/README.md)
+- [2026-12-11 — Raising Awareness of Antisemitism and Reducing It: What the Evidence Supports and How Programmes Combine](democracy_politics_and_information/raising-awareness-of-antisemitism/README.md)
 - [2026-11-18 — A structured debate record: two-party politics, populism and equal participation](democracy_politics_and_information/structured-debate-record/README.md)
 - [2026-11-18 — Two big parties, one narrow debate: party structure, polarisation and reasoning in Canada and the United States](democracy_politics_and_information/two-party-structure-and-reasoning/README.md)
 - [2026-11-18 — Is populism eroding Western democracy? What the evidence supports and what works](democracy_politics_and_information/populism-and-western-democracy/README.md)
