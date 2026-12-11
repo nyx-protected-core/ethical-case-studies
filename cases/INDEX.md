@@ -19,6 +19,7 @@ Cases are grouped by category. Within each category, newest first.
 
 ## Children and education
 
+- [2026-12-11 — Closing the College-Completion Gap for Students of African Descent in the United States and Canada: What the Evidence Supports and How Programmes Combine](children_and_education/college-completion-gap-african-descent/README.md)
 - [2026-11-20 — Youth Unemployment and Crime](children_and_education/youth-unemployment-and-crime/README.md)
 - [2026-11-19 — Who is watching? Oversight failures for children in foster care and legal orphans in the United States: a case study](children_and_education/foster-care-oversight-usa/README.md)
 - [2026-11-19 — Oversight of children in care in Canada: deaths, disappearances, Indigenous over-representation, unlicensed placements, aging out, trafficking and data gaps](children_and_education/foster-care-oversight-canada/README.md)
